@@ -1,8 +1,14 @@
-name = "v20251104"
-main = "_worker.js"
+name = "d-edge-8f3k"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[[kv_namespaces]]
+binding = "KV"
+id = "e49997a75903409190547dd3587ff69e"
+
+
+
+
+
+
