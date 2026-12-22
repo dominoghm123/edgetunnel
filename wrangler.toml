@@ -1,12 +1,10 @@
-name = "d-edge-8f3k"
+name = "d-node-8f3k"
 pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "e49997a75903409190547dd3587ff69e"
-
 
 
 
